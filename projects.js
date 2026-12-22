@@ -1,0 +1,28 @@
+// Ubah isi file ini untuk memperbarui proyek. shape: doc | truck | boxes | trend | car
+window.PROJECTS = [
+ {shape:"doc", color:"#ffb454", tag:"NLP", title:"Surat Masuk NLP",
+  problem:"Surat dinas masuk masih diketik ulang satu per satu ke buku agenda.",
+  method:"IndoNanoT5 hasil fine-tuning, OCR, dan pemeriksaan oleh petugas.",
+  result:"Akurasi perihal 0,84 vs 0,42 (regex), pada 19 surat uji asli.",
+  url:"https://github.com/Muzanni23/surat-masuk-nlp"},
+ {shape:"truck", color:"#4fd1ff", tag:"Computer Vision", title:"Klasifikasi Golongan Kendaraan Tol",
+  problem:"Membandingkan CNN dan Transformer pada dataset InaTRC.",
+  method:"ConvNeXt-T, DeiT III-S, SwinV2-T; 3 seed, cluster bootstrap.",
+  result:"Macro-F1 0,78–0,81. Tidak ada model yang terbukti lebih unggul.",
+  url:"https://github.com/Muzanni23/UAS-ACV_Perbandingan-ConvNeXt-DeiT-III-Swin-V2_InaTRC_AHMAD_MUZANNI-251012000041"},
+ {shape:"boxes", color:"#b794ff", tag:"Review Paper", title:"Review Kritis YOLOv12",
+  problem:"Benarkah attention bisa secepat CNN pada deteksi real-time?",
+  method:"Telaah paper dan verifikasi angka yang dilaporkan.",
+  result:"mAP naik 0,4–1,2 poin dari YOLO11, tetapi latensi 3,4–9,3% lebih tinggi.",
+  url:"https://muzanni23.github.io/review-yolov12-attention-detection/"},
+ {shape:"trend", color:"#5ee6a8", tag:"Regresi Tabular", title:"Prediksi Harga Lelang Kendaraan",
+  problem:"Taksiran harga lelang kendaraan dinas rawan subjektif.",
+  method:"Stacking ensemble: Random Forest, XGBoost, LightGBM, CatBoost, SVR.",
+  result:"Pipeline lengkap dari EDA sampai interpretasi SHAP.",
+  url:""},
+ {shape:"car", color:"#ff7a9a", tag:"ML Service", title:"Smart BMN ML Service",
+  problem:"Model valuasi perlu bisa dipakai aplikasi lain, bukan hanya di notebook.",
+  method:"Regresi (Linear, Random Forest, XGBoost), Flask API, Docker.",
+  result:"Prototipe layanan prediksi nilai pasar kendaraan BMN.",
+  url:"https://github.com/Muzanni23/smart-bmn-ml"}
+];
